@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>realkawaiibaka · 书库</title>
+<meta name="description" content="臧炫懿的书：人工智能、数学与计算机科学的讲义与笔记。">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #ffffff;
+    --fg: #1f2328;
+    --muted: #656d76;
+    --line: #d8dee4;
+    --card: #f6f8fa;
+    --brand: #34557a;
+    --accent: #f2b134;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #8d96a0;
+      --line: #30363d;
+      --card: #161b22;
+      --brand: #7fb3e3;
+      --accent: #f2b134;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC",
+      "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 72px 24px 48px; }
+  header .kicker {
+    font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted);
+  }
+  header h1 { font-size: clamp(2rem, 6vw, 2.75rem); margin: .35em 0 .3em; letter-spacing: -.01em; }
+  header p { color: var(--muted); margin: 0; max-width: 34em; }
+  .rule { height: 1px; background: var(--line); margin: 40px 0; border: 0; }
+  h2.section { font-size: .82rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 16px; font-weight: 600; }
+  ul.books { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+  .book {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--card);
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .book a { display: block; padding: 22px 24px; text-decoration: none; color: inherit; border-radius: 12px; }
+  .book a:hover { border-color: var(--brand); }
+  .book:hover { transform: translateY(-2px); }
+  .book h3 { margin: 0 0 6px; font-size: 1.18rem; color: var(--fg); }
+  .book h3 .arrow { color: var(--muted); font-weight: 400; }
+  .book p { margin: 0; color: var(--muted); font-size: .94rem; }
+  .book .meta { display: inline-block; margin-top: 12px; font-size: .78rem; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; }
+  .book--soon { padding: 22px 24px; color: var(--muted); font-size: .92rem; border-style: dashed; background: transparent; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8rem; display: flex; flex-wrap: wrap; gap: 8px 18px; justify-content: space-between; }
+  footer a { color: var(--muted); }
+  .dot { color: var(--accent); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="kicker">realkawaiibaka</div>
+      <h1>书库</h1>
+      <p>这里放我写的讲义与笔记：人工智能、数学，以及那些「为什么是这样」的问题。</p>
+    </header>
+
+    <hr class="rule">
+
+    <h2 class="section">书目</h2>
+    <ul class="books">
+      <li class="book">
+        <a href="/fai-for-dbd-md/">
+          <h3>人工智能基础知识手册 <span class="arrow">→</span></h3>
+          <p>从线性层到扩散模型与强化学习，一本讲「为什么」的人工智能基础讲义。含数学基础附录与 PyTorch 实践。</p>
+          <span class="meta">臧炫懿 · 2026 · CC BY 4.0</span>
+        </a>
+      </li>
+      <li class="book book--soon">更多书目，陆续上线。</li>
+    </ul>
+
+    <footer>
+      <span>文字与插图 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh">CC BY 4.0</a> · 代码 <a href="https://www.gnu.org/licenses/agpl-3.0.html">AGPL-3.0</a></span>
+      <span class="dot">·</span>
+      <span><a href="https://github.com/ZangXuanyi">GitHub</a></span>
+    </footer>
+  </div>
+</body>
+</html>
